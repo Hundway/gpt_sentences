@@ -1,0 +1,13 @@
+{
+    "n_sentences": 10,
+    "min_sentence_length": 10,
+    "max_sentence_length": 30,
+    "proficiency": "Low N2",
+    "use_known_vocab": true,
+    "highlight_target": true,
+    "deck": "日本語::文章",
+    "note_type": "Basic",
+    "sentence_field": "Front",
+    "translation_field": "Back",
+    "word_field": "TargetWord"
+}
